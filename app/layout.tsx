@@ -12,6 +12,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 const geistMono = Geist_Mono({
+  subsets: ["latin"],
   variable: "--font-geist-mono",
 });
 
@@ -54,7 +55,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={cn("h-full", "antialiased", "scroll-smooth", plusJakarta.variable, geistMono.variable, "font-sans", geist.variable)}
+      className={cn("dark", "h-full", "antialiased", "scroll-smooth", plusJakarta.variable, geistMono.variable, "font-sans", geist.variable)}
     >
       <body className="min-h-full flex flex-col bg-[#0c2340] text-sky-200 selection:bg-cyan-500 selection:text-slate-950">
         {children}

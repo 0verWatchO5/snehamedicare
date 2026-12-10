@@ -41,6 +41,7 @@ import {
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { FileUpload } from "@/components/ui/file-upload";
 
 interface AdminGalleryItem {
   _id: string;
@@ -164,15 +165,17 @@ export default function AdminDashboardClient({
     }
   };
 
-  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    if (e.target.files && e.target.files[0]) {
-      const file = e.target.files[0];
+  const handleSelectedFile = (file: File | null) => {
+    if (file) {
       setUploadFile(file);
       const reader = new FileReader();
       reader.onloadend = () => {
         setUploadPreview(reader.result as string);
       };
       reader.readAsDataURL(file);
+    } else {
+      setUploadFile(null);
+      setUploadPreview(null);
     }
   };
 
@@ -915,55 +918,33 @@ export default function AdminDashboardClient({
               )}
 
               <form onSubmit={handleUploadImage} className="space-y-6">
-                <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
-                  {/* File Dropzone / Preview */}
+                <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+                  {/* File Dropzone / Animated Aceternity Upload */}
                   <div className="md:col-span-5 flex flex-col">
-                    <label className="text-xs font-semibold text-sky-200 mb-2">
-                      Photo File <span className="text-rose-400">*</span>
+                    <label className="text-xs font-semibold text-sky-200 mb-2 flex items-center justify-between">
+                      <span>
+                        Photo File <span className="text-rose-400">*</span>
+                      </span>
+                      <span className="text-[10px] text-sky-400/70 font-normal">
+                        Interactive Drop & Physics Animation
+                      </span>
                     </label>
 
-                    {uploadPreview ? (
-                      <div className="relative rounded-xl overflow-hidden border border-cyan-500/40 bg-[#091b30] flex flex-col items-center justify-center p-2 group">
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img
-                          src={uploadPreview}
-                          alt="Preview"
-                          className="w-full h-48 object-cover rounded-lg"
-                        />
-                        <button
-                          type="button"
-                          onClick={() => {
-                            setUploadFile(null);
-                            setUploadPreview(null);
-                          }}
-                          className="absolute top-4 right-4 p-1.5 rounded-lg bg-rose-600/80 hover:bg-rose-600 text-white text-xs shadow-lg transition-colors cursor-pointer"
-                          title="Remove Image"
-                        >
-                          <Trash2 className="w-4 h-4" />
-                        </button>
-                        <div className="text-[11px] text-sky-300/80 mt-2 truncate max-w-full">
-                          {uploadFile?.name} ({(uploadFile?.size ? (uploadFile.size / 1024).toFixed(0) : 0)} KB)
-                        </div>
-                      </div>
-                    ) : (
-                      <label className="flex-1 min-h-[190px] border-2 border-dashed border-cyan-500/30 hover:border-cyan-400/60 rounded-xl bg-[#091b30]/60 hover:bg-[#091b30]/90 flex flex-col items-center justify-center p-6 text-center cursor-pointer transition-all group">
-                        <input
-                          type="file"
-                          accept="image/png,image/jpeg,image/webp,image/jpg"
-                          onChange={handleFileChange}
-                          className="hidden"
-                        />
-                        <div className="w-12 h-12 rounded-xl bg-cyan-500/10 group-hover:bg-cyan-500/20 text-cyan-400 flex items-center justify-center mb-3 transition-colors">
-                          <UploadCloud className="w-6 h-6" />
-                        </div>
-                        <span className="text-xs font-semibold text-sky-100 group-hover:text-cyan-200">
-                          Click to select photo
-                        </span>
-                        <span className="text-[11px] text-sky-400/60 mt-1">
-                          Supports PNG, JPG, WebP (up to 10MB)
-                        </span>
-                      </label>
-                    )}
+                    <FileUpload
+                      files={uploadFile ? [uploadFile] : []}
+                      previewUrl={uploadPreview}
+                      accept={{
+                        "image/*": [".png", ".jpg", ".jpeg", ".webp"]
+                      }}
+                      isUploading={isUploading}
+                      uploadProgress={uploadProgress}
+                      onChange={(files) => {
+                        handleSelectedFile(files.length > 0 ? files[0] : null);
+                      }}
+                      onRemove={() => {
+                        handleSelectedFile(null);
+                      }}
+                    />
                   </div>
 
                   {/* Form Details */}
