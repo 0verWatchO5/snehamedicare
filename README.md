@@ -1,14 +1,14 @@
-# Sneha Medicare & Insurance Advisory
+# Sneha MediCare Advisory
 
 > **IRDAI Certified Individual Insurance Agent**  
 > Official Agent for **Star Health & Allied Insurance**, **Life Insurance Corporation of India (LIC)**, and **Tata AIG General Insurance**.  
-> Complete insurance coverage across **Health & Mediclaim**, **Car (Zero Depreciation)**, **International & Schengen Travel**, and **Life & Term Security**.
+> Complete insurance coverage across **Health & Mediclaim**, **Motor (Zero Depreciation)**, **International & Schengen Travel**, and **Life & Term Security**.
 
 ---
 
 ## 🌟 Overview
 
-Sneha Medicare & Insurance Advisory is a modern, high-performance web platform built to provide transparent, 1-on-1 personal insurance guidance. Unlike faceless online aggregators, Sneha acts as a dedicated personal advisor who assists families with policy selection, fine-print clause busting, and 45-minute bedside cashless claim assistance at official insurer rates (₹0 extra advisory fee).
+Sneha MediCare Advisory is a modern, high-performance web platform built to provide transparent, 1-on-1 personal insurance guidance. Unlike faceless online aggregators, Sneha acts as a dedicated personal advisor who assists families with policy selection, fine-print clause busting, and 45-minute bedside cashless claim assistance at official insurer rates (₹0 extra advisory fee).
 
 ---
 
@@ -26,7 +26,7 @@ Sneha Medicare & Insurance Advisory is a modern, high-performance web platform b
 
 3. **Tata AIG General Insurance Co. Ltd.**
    - General insurance specialist for motor and international travel.
-   - **Auto Secure (Car Insurance)**: Bumper-to-bumper zero-depreciation coverage with 8,200+ cashless garages.
+   - **Auto Secure (Motor Insurance)**: Bumper-to-bumper zero-depreciation coverage with 8,200+ cashless garages.
    - **Travel Guard**: 100% Schengen Visa-compliant medical insurance (€30,000+), trip cancellation, and flight delay protection.
 
 ---
@@ -35,7 +35,7 @@ Sneha Medicare & Insurance Advisory is a modern, high-performance web platform b
 
 - **Unified Sticky Navigation**: Zero-gap header combining official credentials, live WhatsApp contact, and in-page navigation.
 - **Hero Value Proposition**: Modern, calm design with no synthetic neon glows; establishes immediate trust and category quick-filters.
-- **Interactive Multi-Insurance Calculator**: Instant premium, discount, and tax deduction estimates for Health, Car, Travel, and Life insurance.
+- **Interactive Multi-Insurance Calculator**: Instant premium, discount, and tax deduction estimates for Health, Motor, Travel, and Life insurance.
 - **Curated Policy Showcase**: Filterable plan cards with fine-print highlights (e.g. Zero Room Rent Capping, Bumper-to-Bumper, Schengen Approved).
 - **Cashless Hospital Directory**: Searchable locator across top apex and multi-specialty hospitals in major Indian metros.
 - **45-Minute Bedside Claim Concierge**: Step-by-step interactive simulator detailing how Sneha resolves hospital cashless pre-authorizations.
@@ -94,4 +94,4 @@ Detailed documentation has been compiled in the `docs/` directory:
 
 ## ⚖️ Legal & Regulatory Disclaimer
 
-Sneha (operating as Sneha Medicare & Insurance Advisory) is an IRDAI-certified, licensed individual insurance agent representing authorized insurers. Insurance is the subject matter of solicitation. All policy terms, conditions, coverage limits, exclusions, premium calculations, and claim settlements are strictly governed by the underwriting criteria of respective licensed insurance companies (Star Health & Allied Insurance Co. Ltd., Life Insurance Corporation of India, and Tata AIG General Insurance Co. Ltd.). All quotes are issued strictly at standard official insurer tariffs with zero agent markups. Tax benefits are subject to provisions under Section 80D and Section 80C of the Income Tax Act, 1961.
+Sneha (operating as Sneha MediCare Advisory) is an IRDAI-certified, licensed individual insurance agent representing authorized insurers. Insurance is the subject matter of solicitation. All policy terms, conditions, coverage limits, exclusions, premium calculations, and claim settlements are strictly governed by the underwriting criteria of respective licensed insurance companies (Star Health & Allied Insurance Co. Ltd., Life Insurance Corporation of India, and Tata AIG General Insurance Co. Ltd.). All quotes are issued strictly at standard official insurer tariffs with zero agent markups. Tax benefits are subject to provisions under Section 80D and Section 80C of the Income Tax Act, 1961.

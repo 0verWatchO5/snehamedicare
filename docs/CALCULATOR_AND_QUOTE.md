@@ -37,7 +37,7 @@ The calculator provides instant, client-side pricing approximations across 4 ins
 
 ---
 
-### B. Tab 2: Car Insurance (Zero Depreciation)
+### B. Tab 2: Motor Insurance (Zero Depreciation)
 - **Inputs**:
   - `vehicleSegment`: Hatchback (e.g. Swift/i20), Sedan (e.g. City/Verna), Mid-SUV (e.g. Creta/Seltos), Luxury / EV (e.g. BMW/Ioniq).
   - `vehicleAge`: New (Year 1), 1–2 Years, 2–4 Years, 4+ Years.
@@ -104,7 +104,7 @@ When any quote or consultation CTA is triggered, the public lead capture modal (
 - If MongoDB Atlas is in process of IP whitelisting or temporarily unreachable, the endpoint handles the error gracefully without throwing a 500 error to the client.
 
 ### Step 3: Instant WhatsApp Hand-off Link
-- The API creates a pre-encoded direct WhatsApp message for Sneha's phone (`+91 98765 43210`):
+- The API creates a pre-encoded direct WhatsApp message for Sneha's phone (`+91 7400319725`):
 ```
 *New Insurance Inquiry (Website)*
 • *Name:* Ananya Sharma
