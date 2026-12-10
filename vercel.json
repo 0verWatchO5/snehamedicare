@@ -9,7 +9,7 @@
         },
         {
           "key": "X-Content-Type-Options",
-          "value": "nosniff"
+          "value": "no-sniff"
         },
         {
           "key": "X-Frame-Options",
@@ -29,7 +29,7 @@
         },
         {
           "key": "X-Download-Options",
-          "value": "noopen"
+          "value": "no-open"
         },
         {
           "key": "X-Permitted-Cross-Domain-Policies",
@@ -49,7 +49,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'"
+          "value": "default-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://api.cloudinary.com"
         }
       ]
     }
